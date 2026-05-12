@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelo Profissional</title>
+
+  <!-- Fonte igual estilo Webnode -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">W Web Studio</div>
+
+  <nav id="menu">
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="menu-mobile" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="overlay">
+    <h1>Seu estilo começa aqui</h1>
+    <p>Projetos modernos e atendimento de qualidade</p>
+    <a href="#" class="btn">Saiba mais</a>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="container">
+    <h2>Sobre nós</h2>
+    <p>
+      Trabalhamos com soluções modernas e eficientes,
+      focando na melhor experiência para nossos clientes.
+    </p>
+  </div>
+</section>
+
+<section class="servicos" id="servicos">
+  <div class="container">
+    <h2>Serviços</h2>
+
+    <div class="grid">
+      <div class="item">
+        <h3>Design</h3>
+        <p>Visual moderno e profissional</p>
+      </div>
+
+      <div class="item">
+        <h3>Desenvolvimento</h3>
+        <p>Sites rápidos e responsivos</p>
+      </div>
+
+      <div class="item">
+        <h3>Marketing</h3>
+        <p>Presença digital forte</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Vamos trabalhar juntos?</h2>
+  <a href="#" class="btn">Entrar em contato</a>
+</section>
+
+<section class="contato" id="contato">
+  <div class="container">
+    <h2>Contato</h2>
+    <p>seuemail@email.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 - Todos os direitos reservados</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+
+// efeito header ao rolar (igual Webnode)
+window.addEventListener("scroll", function(){
+  let header = document.getElementById("header");
+  header.classList.toggle("scrolled", window.scrollY > 50);
+});
+</script>
+
+</body>
+</html>

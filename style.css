@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background: transparent;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+header.scrolled {
+  background: rgba(0,0,0,0.9);
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: 300;
+}
+
+.menu-mobile {
+  display: none;
+}
+
+/* HERO */
+.hero {
+  height: 60vh;
+  background: url('https://png.pngtree.com/thumb_back/fh260/background/20240105/pngtree-dynamic-hexagonal-vector-backdrop-featuring-dark-gray-and-green-technology-theme-image_13910085.png') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  text-align: center;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.overlay p {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: 1px solid white;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+/* SEÇÕES */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.item {
+  flex: 1;
+}
+
+.sobre {
+  background: #f7f7f7;
+}
+
+.cta {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+  header {
+    padding: 20px;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: black;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 15px;
+    display: block;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .menu-mobile {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+  .grid {
+    flex-direction: column;
+  }
+
+  .overlay h1 {
+    font-size: 30px;
+  }
+}
